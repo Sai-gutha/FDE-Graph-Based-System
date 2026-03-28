@@ -1,0 +1,26 @@
+# Environment
+.env
+
+# Generated database
+data/sap_o2c.db
+
+# Raw dataset zip (large binary)
+sap-order-to-cash-dataset.zip
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Claude session files
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
